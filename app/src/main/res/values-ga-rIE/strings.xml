@@ -1091,19 +1091,19 @@ drawable-xxxhdpi/morphe_notification_icon_custom.png (96x96 px)"</string>
     <!-- Settings - Advanced Tab - Patch Options Section: Custom Header -->
     <string name="settings_advanced_patch_options_custom_header">Lógó ceanntásc saincheaptha</string>
     <string name="settings_advanced_patch_options_custom_header_description">Athraíonn lógó an cheanntásca</string>
-    <string name="settings_advanced_patch_options_custom_header_instruction">"Foldar le híomhánna le húsáid mar lógó ceannair pearsanaithe.
+    <string name="settings_advanced_patch_options_custom_header_instruction">"Fillteán ina bhfuil íomhánna le húsáid mar lógó saincheaptha sa cheanntásc.
 
-Caithfidh an foldar aon Focaldar nó níos mó as na foldair seo a pháirceáil, ag brath ar DPI an ghléas:
+Caithfidh ceann amháin nó níos mó de na fillteáin seo a leanas a bheith sa bhfillteán, ag brath ar DPI na feiste:
 - drawable-hdpi
 - drawable-xhdpi
 - drawable-xxhdpi
 - drawable-xxxhdpi
 
-Caithfidh gach ceannas na bhfoldar na comhaid seo go léir a chomhfháil:
+Caithfidh na comhaid seo a leanas go léir a bheith i ngach ceann de na fillteáin:
 morphe_header_custom_light.png
 morphe_header_custom_dark.png
 
-Caithfidh thoisí an íomhánach a bheith mar seo:
+Caithfidh toisí na n-íomhánna a bheith mar seo a leanas:
 - drawable-hdpi: 194x72 px
 - drawable-xhdpi: 258x96 px
 - drawable-xxhdpi: 387x144 px

@@ -965,7 +965,7 @@ Al desinstalarla se borrarán permanentemente todos los datos de la aplicación"
     <!-- Shown before pre-release updates are turned on for the app itself. Patches have their own toggle in each patch source -->
     <string name="settings_advanced_updates_prerelease_warning_message">"Las versiones pre-lanzamiento de Morphe todavía están en desarrollo y pueden ser inestables.
 
-Los parches no se ven afectados: habilita los parches pre-lanzamiento para cada fuente en la lista de fuentes de parches"</string>
+Los parches no se ven afectados: activa los parches pre-lanzamiento para cada fuente en la lista de fuentes de parches"</string>
     <!-- How far Morphe keeps itself and its patch sources up to date when it opens. A pull to refresh always checks -->
     <string name="settings_auto_updates">Actualizaciones automáticas</string>
     <string name="settings_auto_updates_description">Lo que Morphe hace con las actualizaciones al abrirse. Deslizar para actualizar siempre realiza una comprobación</string>

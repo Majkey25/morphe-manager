@@ -388,7 +388,7 @@ APK ファイルの取得元を選択してください"</string>
     <string name="expert_mode_options_customized">カスタマイズ済み</string>
     <string name="expert_mode_patch_required_by_installer">選択したインストール対象に必要です</string>
     <string name="expert_mode_patch_unavailable_for_installer">選択したインストール対象では利用できません</string>
-    <string name="expert_mode_patch_unavailable_for_architecture">%s用にビルドされたAPKが必要です</string>
+    <string name="expert_mode_patch_unavailable_for_architecture">%s 向けにビルドされた APK が必要です</string>
     <string name="expert_mode_multiple_sources_warning_title">複数のパッチソースが選択されました</string>
     <string name="expert_mode_multiple_sources_warning_conflict">異なるソースのパッチは併用を想定していないため、競合したり、アプリが正常に動作しなくなったりする場合があります</string>
     <!-- Home Screen - Home Sub-Dialogs -->

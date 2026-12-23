@@ -408,7 +408,7 @@ Parimate tulemuste saamiseks soovitab see rakendus kasutada &lt;b&gt;täielikku 
     <string name="home_foreign_abi_warning_title">APK teise seadme jaoks</string>
     <string name="home_foreign_abi_warning_message">"Sellel APK-l on kohalik kood ainult arhitektuurile &lt;b&gt;%1$s&lt;/b&gt;, mida see seade (&lt;b&gt;%2$s&lt;/b&gt;) ei saa käivitada.
 
-Paigutatud rakendust ei installita siia. Vali selle asemel selle seadme jaoks ehitatud APK"</string>
+Parandatud rakendust ei installita siia. Vali selle asemel selle seadme jaoks ehitatud APK"</string>
     <string name="home_dialog_unsupported_version_experimental_label">Eksperimentaalne</string>
     <string name="home_dialog_unsupported_version_experimental_description">Selle versiooni tugi on eksperimentaalne ning see võib olla ebastabiilne või mittetäielik</string>
     <string name="morphe_experimental_app_version_dialog_title">Kas soovid eksperimenteerida? 🧪</string>

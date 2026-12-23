@@ -100,7 +100,7 @@
     <string name="home_category_new_title">Nova kategorija</string>
     <string name="home_category_rename_title">Preimenuj kategorijo</string>
     <string name="home_category_name">Ime kategorije</string>
-    <string name="home_category_name_description">Domachi zaslon grozuje svoje aplikacije pod tem imenom</string>
+    <string name="home_category_name_description">Domači zaslon združi svoje aplikacije pod tem imenom</string>
     <string name="home_category_move_to">Premakni v kategorijo</string>
     <string name="home_category_move_selected_title">Premakni izbrane aplikacije</string>
     <!-- %s is the name of the category -->
@@ -298,7 +298,7 @@
     <string name="home_apk_helper_no_access">Pomožni program ni odobril dostopa do APK-ja, ki ga je vrnil</string>
     <string name="home_apk_helper_no_package">Pomožna aplikacija ni povedala, katero nameščeno aplikacijo uporabiti.</string>
     <string name="home_apk_helper_wrong_package">Pomožna aplikacija je vrnila drugo aplikacijo, kot je tista, ki se popravlja.</string>
-    <string name="home_apk_helper_installed_unavailable">Morphe ni mogel uporabiti nameščene aplikacije.</string>
+    <string name="home_apk_helper_installed_unavailable">Morphe ni mogel uporabiti nameščene aplikacije</string>
     <string name="home_apk_helper_installed_incompatible">Nameščene različice ni mogoče popraviti.</string>
     <string name="home_apk_use_saved_copy">Uporabi shranjeno kopijo</string>
     <string name="home_apk_use_installed_app">Uporabi nameščeno aplikacijo</string>
@@ -1563,7 +1563,7 @@ Podrobnosti: %2$s"</string>
     <!-- A file a patch source is added from, as a field label -->
     <string name="file">Datoteka</string>
     <!-- Chip marking an install as a copy of an app kept alongside it, a noun rather than an action -->
-    <string name="clone">Kloniraj</string>
+    <string name="clone">Klon</string>
     <!-- Button that starts patching the selected app. A verb, as in "patch this app" -->
     <string name="patch">Popravi</string>
     <string name="patching">Popravljanje</string>

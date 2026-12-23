@@ -772,7 +772,7 @@ Deinstaliranje će trajno izbrisati sve podatke aplikacije"</string>
     <string name="patcher_message_10">Odlični patchevi su vrijedni čekanja… ⏳</string>
     <string name="patcher_message_11">Poliranje piksela dok ne zasjaju… 💎</string>
     <string name="patcher_message_12">Molimo vas da ostanete na svojim mjestima dok kapetan ne ugasi znak \"Patchanje u tijeku\".\"… 💺✈️</string>
-    <string name="patcher_message_13">Priprema vaše patchane aplikacija, vruće i svježe… 🍳</string>
+    <string name="patcher_message_13">Priprema vaše patchane aplikacije, vruće i svježe… 🍳</string>
     <!-- "bytecode" can be translated from "the app code" -->
     <string name="patcher_message_14">Uljudno pregovaranje s bajtkodom… 🤝</string>
     <!-- Space flight communications callout. -->
